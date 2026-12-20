@@ -1,0 +1,6 @@
+# Input suara (opsional) untuk tombol mikrofon di kolom chat Streamlit.
+# Membutuhkan ffmpeg terpasang di sistem (apt install ffmpeg / choco install ffmpeg).
+# Model Whisper "base" (~140 MB) diunduh otomatis saat pertama dipakai.
+# Ganti model lewat variabel lingkungan: STKI_WHISPER_MODEL=small
+-r requirements.txt
+openai-whisper

@@ -1,0 +1,18 @@
+# --- Antarmuka ---
+streamlit>=1.68        # diuji pada 1.68.0 (st.navigation, st.badge, container horizontal)
+altair>=5.0            # grafik di halaman Evaluasi & Clustering
+
+# --- Data & Machine Learning ---
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10
+scikit-learn>=1.2.2    # TF-IDF, KNN eval, K-Means, Naive Bayes
+
+# --- NLP Bahasa Indonesia ---
+Sastrawi>=1.0.1        # stemming & stopword
+
+# --- Opsional (notebook / laporan) ---
+matplotlib>=3.7.1
+seaborn>=0.12.2
+
+# Input suara bersifat opsional: lihat requirements-voice.txt

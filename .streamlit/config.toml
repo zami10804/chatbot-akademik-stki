@@ -1,0 +1,20 @@
+[server]
+runOnSave = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+baseRadius = "medium"
+showSidebarBorder = true
+
+# Palet grafik tervalidasi (aman buta warna, urutan slot tetap)
+[theme.light]
+primaryColor = "#257de0"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+chartSequentialColors = ["#cce3fd", "#b6d5f8", "#9dc8f7", "#84b9f3", "#6aabf1", "#519ced", "#338ced", "#257de0", "#1b64be", "#0f4a96"]
+
+[theme.dark]
+primaryColor = "#338ced"
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"]
+chartSequentialColors = ["#0e3d7e", "#0f4a96", "#1757ac", "#1b64be", "#2370cd", "#257de0", "#338ced", "#519ced", "#84b9f3", "#b6d5f8"]

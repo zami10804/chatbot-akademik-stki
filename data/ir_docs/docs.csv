@@ -1,0 +1,84 @@
+doc_id,text,label
+D001,"Perkuliahan online dilakukan melalui platform Zoom dan Google Meet",Platform
+D002,"Google Classroom digunakan untuk membagikan materi dan tugas",Platform
+D003,"LMS Moodle membantu dosen mengelola pembelajaran daring",Platform
+D004,"Microsoft Teams sering digunakan untuk kelas online sinkron",Platform
+D005,"Zoom memungkinkan interaksi langsung antara dosen dan mahasiswa",Platform
+D006,"Platform e-learning kampus menyediakan forum diskusi",Platform
+D007,"Penggunaan LMS memudahkan pengumpulan tugas mahasiswa",Platform
+D008,"Video conference menjadi sarana utama kuliah daring",Platform
+D009,"Aplikasi Webex digunakan untuk perkuliahan jarak jauh",Platform
+D010,"Sistem e-learning kampus terintegrasi dengan akun mahasiswa",Platform
+D011,"Platform digital mendukung penyampaian materi kuliah online",Platform
+D012,"Dosen menggunakan LMS untuk mengunggah modul pembelajaran",Platform
+D013,"Google Meet sering dipakai untuk presentasi kelompok",Platform
+D014,"Zoom digunakan untuk kuliah tamu secara daring",Platform
+D015,"Learning Management System membantu monitoring kehadiran",Platform
+D016,"Platform online memungkinkan pembelajaran tanpa batas lokasi",Platform
+D017,"LMS menyediakan fitur kuis dan forum diskusi",Platform
+D018,"Media pembelajaran online mempermudah akses materi",Platform
+D019,"Platform digital mendukung pembelajaran jarak jauh",Platform
+D020,"Sistem LMS memfasilitasi proses belajar mengajar daring",Platform
+
+D021,"Metode hybrid learning menggabungkan kuliah online dan tatap muka",Metode
+D022,"Pembelajaran sinkron dilakukan secara real time",Metode
+D023,"Pembelajaran asinkron memungkinkan mahasiswa belajar mandiri",Metode
+D024,"Hybrid learning memberikan fleksibilitas waktu belajar",Metode
+D025,"Metode flipped classroom digunakan dalam kuliah online",Metode
+D026,"Pembelajaran daring mendorong mahasiswa belajar mandiri",Metode
+D027,"Kuliah hybrid mengurangi kepadatan ruang kelas",Metode
+D028,"Metode online learning memanfaatkan teknologi digital",Metode
+D029,"Pendekatan asinkron membantu mahasiswa mengatur waktu",Metode
+D030,"Model pembelajaran hybrid semakin populer di perguruan tinggi",Metode
+D031,"Metode sinkron memerlukan koneksi internet stabil",Metode
+D032,"Pembelajaran daring berbasis video menjadi metode utama",Metode
+D033,"Hybrid learning meningkatkan efektivitas pembelajaran",Metode
+D034,"Metode pembelajaran digital mendukung fleksibilitas",Metode
+D035,"Pembelajaran jarak jauh memanfaatkan teknologi informasi",Metode
+D036,"Kuliah online memungkinkan akses materi kapan saja",Metode
+D037,"Metode daring membantu mahasiswa dari berbagai daerah",Metode
+D038,"Pembelajaran asinkron cocok untuk materi teoritis",Metode
+D039,"Metode hybrid memberikan pengalaman belajar yang variatif",Metode
+D040,"Pembelajaran digital mengubah cara dosen mengajar",Metode
+
+D041,"Ujian online dilakukan melalui LMS kampus",Evaluasi
+D042,"Kuis daring digunakan untuk evaluasi pembelajaran",Evaluasi
+D043,"Penilaian tugas dilakukan secara online",Evaluasi
+D044,"Ujian akhir semester dilaksanakan secara daring",Evaluasi
+D045,"Evaluasi pembelajaran dilakukan melalui sistem e-learning",Evaluasi
+D046,"Dosen menggunakan kuis online untuk menilai pemahaman",Evaluasi
+D047,"Ujian daring memiliki batas waktu pengerjaan",Evaluasi
+D048,"Sistem proktor digunakan saat ujian online",Evaluasi
+D049,"Penilaian online memudahkan rekap nilai mahasiswa",Evaluasi
+D050,"Evaluasi hasil belajar dilakukan secara digital",Evaluasi
+D051,"Ujian online mengurangi penggunaan kertas",Evaluasi
+D052,"Kuis daring membantu mengukur pemahaman mahasiswa",Evaluasi
+D053,"Evaluasi berbasis LMS meningkatkan efisiensi",Evaluasi
+D054,"Ujian daring memerlukan pengawasan khusus",Evaluasi
+D055,"Penilaian online mempercepat proses evaluasi",Evaluasi
+D056,"Ujian online dilaksanakan secara terjadwal",Evaluasi
+D057,"Evaluasi pembelajaran daring menggunakan sistem otomatis",Evaluasi
+D058,"Dosen memberikan nilai melalui platform e-learning",Evaluasi
+D059,"Kuis online dilakukan setelah sesi perkuliahan",Evaluasi
+D060,"Evaluasi digital memudahkan pemantauan hasil belajar",Evaluasi
+
+D061,"Koneksi internet yang tidak stabil menjadi kendala kuliah online",Kendala
+D062,"Mahasiswa mengalami kesulitan sinyal saat kuliah daring",Kendala
+D063,"Kuota internet menjadi masalah dalam pembelajaran online",Kendala
+D064,"Gangguan teknis sering terjadi saat perkuliahan daring",Kendala
+D065,"Kurangnya interaksi langsung menjadi hambatan kuliah online",Kendala
+D066,"Masalah jaringan mengganggu proses pembelajaran daring",Kendala
+D067,"Mahasiswa kesulitan memahami materi secara online",Kendala
+D068,"Perangkat yang tidak memadai menjadi kendala",Kendala
+D069,"Kuliah online membutuhkan perangkat dan internet stabil",Kendala
+D070,"Gangguan listrik mempengaruhi pembelajaran daring",Kendala
+D071,"Mahasiswa merasa kurang fokus saat kuliah online",Kendala
+D072,"Interaksi dosen dan mahasiswa menjadi terbatas",Kendala
+D073,"Masalah teknis sering muncul saat ujian daring",Kendala
+D074,"Keterbatasan kuota menghambat akses materi",Kendala
+D075,"Mahasiswa mengalami kelelahan belajar daring",Kendala
+D076,"Kesulitan teknis menghambat proses evaluasi online",Kendala
+D077,"Koneksi lambat mempengaruhi kualitas pembelajaran",Kendala
+D078,"Hambatan teknis sering dialami saat kuliah daring",Kendala
+D079,"Masalah sinyal mempengaruhi kehadiran mahasiswa",Kendala
+D080,"Kendala teknis menjadi tantangan pembelajaran online",Kendala
