@@ -7,8 +7,6 @@ Open in Streamlit
 🌐 Demo aplikasi: https://chatbot-akademik-stki.streamlit.app/
 
 Nama : Muhamad Aziz Zahrul Zamzami
-NIM : A11.2023.15156
-Kelas : A11.4706
 Mata Kuliah : Sistem Temu Kembali Informasi
 📋 Deskripsi Proyek
 
@@ -52,10 +50,6 @@ chatbot-akademik-stki/
 │
 ├─ notebooks/
 │  └─ UAS_STKI_A11.2023.15156.ipynb   # Jupyter Notebook untuk eksperimen & visualisasi
-│
-├─ reports/
-│  ├─ Laporan UAS STKI.docx     # Laporan resmi proyek akhir
-│  └─ readme.md                 # Dokumentasi versi awal
 │
 ├─ .streamlit/config.toml       # Tema & palet grafik aplikasi
 ├─ requirements.txt             # Daftar dependensi library Python
